@@ -26,7 +26,7 @@ This project automatically builds and pushes Docker images to Docker Hub on ever
 
 - **Repository:** `freelyit/json-formatter`
 - **Tags:** `latest` (latest build from main)
-- **Base Image:** `mcr.microsoft.com/dotnet/aspnet:10.0`
+- **Base Image:** `mcr.microsoft.com/dotnet/aspnet:10.0.16`
 - **Port:** 8080
 
 ## Docker Hub Setup

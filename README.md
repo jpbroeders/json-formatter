@@ -32,7 +32,7 @@ A live demo can be found at [https://json-formatter.apps.freelyit.nl/](https://j
 
 ### Prerequisites
 
-- .NET 10.0 SDK
+- .NET 10.0 SDK, preferably the latest patch (currently 10.0.405). `global.json` makes `dotnet` use the newest installed 10.0 SDK, even when a newer major version is installed
 - Docker (optional, for containerized deployment)
 
 ### Running Locally
@@ -91,7 +91,7 @@ json-formatter/
 ## Technical Details
 
 - **Framework**: ASP.NET Core 10.0
-- **Runtime**: .NET 10.0
+- **Runtime**: .NET 10.0.16 (Docker image)
 - **Container**: Multi-stage Docker build with minimal ASP.NET runtime
 - **Port**: 8080 (Docker), 5000 (local development)
 
