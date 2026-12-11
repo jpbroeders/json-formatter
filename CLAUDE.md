@@ -82,7 +82,8 @@ docker run -p 8080:8080 freelyit/json-formatter:latest
 ## Project Structure
 
 - **json-formatter.csproj**: .NET 10.0 web project with implicit usings and nullable reference types enabled
-- **Dockerfile**: Multi-stage build using .NET 10.0 SDK and ASP.NET runtime, exposes port 8080
+- **Dockerfile**: Multi-stage build pinned to .NET SDK `10.0.405` and ASP.NET runtime `10.0.16`, exposes port 8080. Bump both tags when a new .NET 10 patch is released
+- **global.json**: Pins the SDK to .NET 10 (`10.0.100` with `rollForward: latestFeature`), so the newest installed 10.0.x SDK is used and never a .NET 11 SDK
 - **.dockerignore**: Optimizes Docker build context by excluding unnecessary files
 - **appsettings.json**: Standard ASP.NET Core configuration (logging only)
 - **.github/workflows/docker-build-push.yml**: GitHub Actions workflow for automated Docker Hub deployment
